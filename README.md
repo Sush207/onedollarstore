@@ -6,7 +6,7 @@ A macOS menu bar app that remembers where your windows go and puts them back whe
 
 ## Install
 
-1. On Apple silicon, download and unzip [QuietLayouts.zip](https://github.com/Sushantpandita7/onedollarstore/releases/download/v1.3.4/QuietLayouts-1.3.4.zip), move **Quiet Layouts.app** to **Applications**, and open it. Quit any older copy first. This build is not notarized, so Gatekeeper may block it.
+1. On Apple silicon, download and unzip [QuietLayouts.zip](https://raw.githubusercontent.com/Sushantpandita7/onedollarstore/main/QuietLayouts.zip), move **Quiet Layouts.app** to **Applications**, and open it. Quit any older copy first. This build is not notarized, so Gatekeeper may block it.
 2. On macOS 27.3+, select **Setup: click here first → Open Settings** from the menu bar. In **System & App Protection Override**, add Quiet Layouts, pick **Choose Apps**, and set only the apps you want to arrange to **Always**. No system-wide override needed. On older macOS versions, use **Open Accessibility Settings…** instead.
 
 ## Use it
