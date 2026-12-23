@@ -2,7 +2,7 @@
 
 A macOS menu bar app that remembers where your windows go and puts them back when you switch monitors.
 
-![Illustration: when you reconnect your home monitor, Quiet Layouts restores the Home preset.](assets/quiet-layouts-illustration.svg)
+![Quiet Layouts opens from the split-window icon in the macOS menu bar. The Home preset is selected, and the monitor shows the restored layout.](assets/quiet-layouts-illustration.svg)
 
 ## Install
 
